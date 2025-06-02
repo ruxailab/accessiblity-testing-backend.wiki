@@ -1,7 +1,7 @@
 Welcome to the accessibility-testing wiki!
 # Manual Web-Axe-testing 
 
-##Documentation
+## Documentation
 
 ![image](https://github.com/user-attachments/assets/ceccc35f-27ae-473e-90ac-7c8d885733ef)
 
